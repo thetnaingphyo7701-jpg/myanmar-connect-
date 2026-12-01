@@ -1,0 +1,11 @@
+{
+  "name": "Myanmar Connect",
+  "short_name": "MyanmarConnect",
+  "description": "Myanmar Connect social app prototype",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f5fa",
+  "theme_color": "#1769e0",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
